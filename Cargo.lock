@@ -1476,7 +1476,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 [[package]]
 name = "lorecore"
 version = "0.1.0"
-source = "git+https://github.com/TheComamba/LoreCore.git?branch=main#acf4a1f5879296d769e821a6551564ffa91b8b15"
+source = "git+https://github.com/TheComamba/LoreCore.git?branch=main#24383f59ac5f74cd54a7be9f5bf07d82145fcfdb"
 dependencies = [
  "diesel",
  "diesel_migrations",
